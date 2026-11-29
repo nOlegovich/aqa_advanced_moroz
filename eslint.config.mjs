@@ -12,13 +12,24 @@ export default [
       sourceType: "module",
       globals: { ...globals.browser, ...globals.node },
     },
+
+    
     rules: {
-      "no-console": 0,       // вимкнено
-      "no-unused-vars": 1,   // попередження
-      eqeqeq: 2,             // помилка
-      "prefer-const": 2,     // помилка
-      "no-var": 2,           // помилка
-        "no-undef": 1, // попередження 
+      "no-console": 0, // вимкнено
+      "no-unused-vars": 1, // попередження
+      eqeqeq: 2, // помилка
+      "prefer-const": 2, // помилка
+      "no-var": 2, // помилка
+      "no-undef": 1, // попередження
+    },
+  },
+
+
+
+  {
+    files: ["**/*.test.js", "**/*.spec.js"],
+    languageOptions: {
+      globals: { ...globals.jest },
     },
   },
   eslintConfigPrettier,
