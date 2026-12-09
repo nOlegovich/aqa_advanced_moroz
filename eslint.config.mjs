@@ -32,5 +32,29 @@ export default [
       globals: { ...globals.jest },
     },
   },
+  
+
+
+  {
+    files: ['cypress/**/*.js'],
+    ...pluginCypress.configs.recommended,
+    languageOptions: {
+      globals: {
+        ...globals.browser,
+        ...globals.mocha,
+        cy: 'readonly',
+        Cypress: 'readonly',
+      },
+    },
+  },
+  {
+    files: ['cypress.config.js'],
+    languageOptions: {
+      sourceType: 'commonjs',
+      globals: { ...globals.node },
+    },
+  },
+
+  
   eslintConfigPrettier,
 ];
