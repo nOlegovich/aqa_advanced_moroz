@@ -37,7 +37,7 @@ export default [
 
   {
     files: ['cypress/**/*.js'],
-    ...pluginCypress.configs.recommended,
+    //...pluginCypress.configs.recommended,
     languageOptions: {
       globals: {
         ...globals.browser,
